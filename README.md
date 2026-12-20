@@ -150,9 +150,9 @@ Students should have prior knowledge of:
 ```text
 blockchain-technology/
 ├── README.md
-├── syllabus/
+├── Syllabus/
 │   └── Syllabus_Blockchain_Technology.pdf
-├── practicals/
+├── Practicals/
 │   ├── practical-01-hash-and-signatures/
 │   ├── practical-02-block-chaining/
 │   ├── practical-03-utxo-ledger/
@@ -165,13 +165,13 @@ blockchain-technology/
 │   ├── practical-10-bitcoin-tx-tracing/
 │   ├── practical-11-fabric-chaincode/
 │   └── practical-12-fabric-client-app/
-├── notes/
-│   ├── unit-1/
-│   ├── unit-2/
-│   ├── unit-3/
-│   ├── unit-4/
-│   ├── unit-5/
-│   └── unit-6/
+├── Lecture Notes/
+│   ├── Unit 1/
+│   ├── Unit 2/
+│   ├── Unit 3/
+│   ├── Unit 4/
+│   ├── Unit 5/
+│   └── Unit 6/
 └── resources/
 ```
 
@@ -193,7 +193,7 @@ blockchain-technology/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/blockchain-technology.git
+git clone https://github.com/AbhishekChauhan9036/blockchain-technology.git
 cd blockchain-technology
 ```
 
