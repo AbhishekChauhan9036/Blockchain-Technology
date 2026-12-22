@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple D-App</title>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.0/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+    <h2>Simple Decentralized Application</h2>
+
+    <button onclick="connectWallet()">Connect Wallet</button>
+
+    <p id="account">Wallet: Not Connected</p>
+
+    <input type="text" id="newMessage" placeholder="Enter Message">
+    <button onclick="updateMessage()">Update Message</button>
+
+    <p id="message">Message: Loading...</p>
+
+    <script>
+        const contractAddress = "YOUR_CONTRACT_ADDRESS";
+
+        const abi = [
+            "function getMessage() view returns (string)",
+            "function setMessage(string)"
+        ];
+
+        let signer;
+        let contract;
+
+        async function connectWallet() {
+            const provider = new ethers.BrowserProvider(window.ethereum);
+            await provider.send("eth_requestAccounts", []);
+            signer = await provider.getSigner();
+
+            contract = new ethers.Contract(
+                contractAddress, abi, signer
+            );
+
+            document.getElementById("account").innerText =
+                "Wallet: " + await signer.getAddress();
+
+            getMessage();
+        }
+
+        async function getMessage() {
+            const msg = await contract.getMessage();
+            document.getElementById("message").innerText =
+                "Message: " + msg;
+        }
+
+        async function updateMessage() {
+            const msg = document.getElementById("newMessage").value;
+
+            const tx = await contract.setMessage(msg);
+            await tx.wait();
+
+            getMessage();
+        }
+    </script>
+</body>
+</html>

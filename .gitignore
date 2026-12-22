@@ -1,0 +1,144 @@
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+secrets/
+private/
+wallet.json
+mnemonic.txt
+
+# Solidity
+*.bin
+*.abi
+*.solc
+*.sol.tmp
+
+# Hardhat
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+hardhat-deployments/
+
+# Foundry
+out/
+broadcast/
+cache_forge/
+forge-cache/
+
+# Truffle
+build/
+truffle-config.local.js
+
+# Ganache
+ganache-data/
+database/
+
+# Remix IDE
+.remix/
+.remix.cache/
+
+# Ethereum
+.ethereum/
+geth/
+keystore/
+
+# Polygon
+polygon-data/
+
+# Web3
+web3_storage/
+web3_cache/
+
+# IPFS
+.ipfs/
+ipfs-data/
+
+# Deployment
+deployments/local/
+deployments/development/
+*.address
+
+# Testing
+coverage/
+.nyc_output/
+test-results/
+
+# Logs
+logs/
+*.log
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python Blockchain Projects
+__pycache__/
+*.py[cod]
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Temporary Files
+*.tmp
+*.bak
+*.temp
+
+# Documentation Build
+site/
+dist/
+docs/_build/
+
+# Database
+*.sqlite
+*.db
+
+# Docker
+docker-compose.override.yml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Backup Files
+*.backup
+*.old
+
+# Keep Important Configuration Examples
+!.env.example
+
+# VISUAL STUDIO CODE
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# VS Code Workspace
+*.code-workspace
+
+# VS Code History and Cache
+.history/
+.vscode-test/
+*.vsix
+
+# Debug Files
+.debug/
